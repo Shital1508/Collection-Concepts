@@ -6,7 +6,7 @@ import java.util.ListIterator;
 public class Demo {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
 
 		
 //		ArrayList<String> al=new ArrayList<String>();
